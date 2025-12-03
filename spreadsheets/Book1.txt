@@ -1,0 +1,11 @@
+ticket_id	created_at	closed_at	outlet_id	cms_id	created_date	closed_date	created_hour	closed_hour	time_diff_hours	same_day	same_hour
+isu-sjd-457	19-08-2021 16:45	22-08-2021 12:33	wrqy-juv-978	vew-iuvd-12	19-08-2021	22-08-2021	16	12	68	No	No
+qer-fal-092	21-08-2021 11:09	21-08-2021 17:13	8woh-k3u-23b	abc-xyz-999	21-08-2021	21-08-2021	11	17	6	Yes	No
+wer-tyu-112	21-08-2021 09:15	21-08-2021 10:05	wrqy-juv-978	cms-a1	21-08-2021	21-08-2021	9	10	1	Yes	No
+mns-lop-889	22-08-2021 14:05	22-08-2021 18:25	8woh-k3u-23b	cms-a2	22-08-2021	22-08-2021	14	18	4	Yes	No
+bvc-hyt-552	22-08-2021 14:55	22-08-2021 15:05	abc-out-002	cms-a3	22-08-2021	22-08-2021	14	15	1	Yes	No
+plo-ikm-331	22-08-2021 10:32	22-08-2021 11:40	abc-out-002	cms-a4	22-08-2021	22-08-2021	10	11	1	Yes	No
+juy-tgb-771	23-08-2021 08:45	23-08-2021 09:10	main-out-001	cms-a5	23-08-2021	23-08-2021	8	9	1	Yes	No
+zas-xcv-119	23-08-2021 08:45	23-08-2021 12:00	main-out-001	cms-a6	23-08-2021	23-08-2021	8	12	4	Yes	No
+qwe-rty-008	23-08-2021 12:02	23-08-2021 12:45	wrqy-juv-978	cms-a7	23-08-2021	23-08-2021	12	12	0	Yes	Yes
+lki-mnb-452	24-08-2021 17:25	24-08-2021 18:30	8woh-k3u-23b	cms-a8	24-08-2021	24-08-2021	17	18	1	Yes	No
